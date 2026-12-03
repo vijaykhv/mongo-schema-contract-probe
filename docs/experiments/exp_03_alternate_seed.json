@@ -1,0 +1,27 @@
+{
+  "name": "exp_03_alternate_seed",
+  "seed": 20260999,
+  "sample_size": 240,
+  "headline_metric_name": "missed_path_count",
+  "headline_metric_value": 2,
+  "resolution_floor_pct": 1.5,
+  "uncomfortable_finding": "Sampling the first 200 documents found 0 conflicts yet missed 2 polymorphic paths that crash Spark.",
+  "details": {
+    "headline_metric_name": "missed_path_count",
+    "headline_metric_value": 2,
+    "uncomfortable_finding": "Sampling the first 200 documents found 0 conflicts yet missed 2 polymorphic paths that crash Spark.",
+    "sample_vs_full": {
+      "total_docs": 480,
+      "head_sample_docs": 200,
+      "head_conflicts_found": 0,
+      "full_conflicts_found": 2,
+      "missed_polymorphic_paths": [
+        "amount",
+        "metadata.tags"
+      ],
+      "missed_path_count": 2,
+      "rule_of_three_upper_bound_pct": 1.5
+    },
+    "resolution_floor_pct": 1.5
+  }
+}
